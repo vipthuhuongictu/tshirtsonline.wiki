@@ -1,7 +1,7 @@
 Áo thun có bề dày lịch sử lâu đời và được sử dụng phổ biến rộng rãi và là trang phục sử dụng nhiều nhất mà nền thời trang đã sản sinh ra vì chúng không chỉ đẹp, bền, thoải mái khi mặc và rất linh động khi phối đồ.
 Bạn đang có ý tưởng kinh doanh thời trang áo thun( [t-shirts fashion](http://thetshirtsfashion.com/) )?
 Nếu bạn có ý tưởng kinh doanh ngành thời trang áo thun, may áo thun quảng cáo, may áo thun đồng phục và bạn thay vì lấy hàng may sẵn, bạn lại thích mua vải về tự may hay thuê gia công theo thiết kế riêng với những mẫu độc đáo do chính bạn thiết kế ra, và chắc chắn với những bạn mới làm quen với ngành thời trang thì không khỏi bớ ngớ khi chọn nguyên liệu vải, với những chợ vải sỉ như chợ Tân bình, chợ Soái kinh lân,… hẳn các bạn sẽ hoa cả mắt với các loại vải khác nhau như tên gọi, đặc tính, chất liệu khác nhau cùng với giá cả cũng khác nhau.
->>> Quà tặng cho những người yêu chó ([gifts for dog lovers](http://thetshirtsfashion.com/dogs-t-shirts))
+Xem thêm: Quà tặng cho những người yêu chó ([gifts for dog lovers](http://thetshirtsfashion.com/dogs-t-shirts))
 Vậy làm sao để nhận biết được các loại vải may áo thun?
 1. Vải thun trơn cotton
 Vải thun trơn cotton là loại vải được sử dụng phổ biến nhất bởi giá thành rẻ, chất liệu vải cũng khá nhẹ, có thể may được nhiều áo hơn, thích hợp cho may các kiểu áo thun đơn giản như áo thun cổ tròn, cổ bẻ, cổ tim,…
@@ -9,14 +9,14 @@ Vải thun tron Cotton có nhiều loại khác nhau;
 a. Thun 100% Cotton
 Nguồn gốc: Được làm nên bởi sợi quả bông chuyên sâu hơn hẳn loại xenluloxo ( Sợi bông)
 Đặc tính: có khả năng có giãn tốt loại 2 chiều hoặc 4 chiều, loại 4 chiều, hút ẩm tốt, thoải mái khi mặc và vận động, đặc biệt rất thích hợp với khí hậu nhiệt đới của Việt Nam, Tuy nhiên áo thun có thành phần 100% Cotton thì có giá thành hơi cao so với các loại vải khác, và hay nhăn và xù lông
->>> áo thun chú mèo vui vẻ ( [funny cat shirts](http://thetshirtsfashion.com/cats-t-shirts) )
+Xem thêm: áo thun chú mèo vui vẻ ( [funny cat shirts](http://thetshirtsfashion.com/cats-t-shirts) )
 b. Thun 65% Cotton hay còn gọi là Cotton 65/35 ( CVC)
 Nguồn gốc: Thành phần bao gồm 65% Sợi Cotton và 35% sợi PE, loại vải này được cấu tạo bởi hai thành phần là sợi cotton và sợi PE.
 Đặc tính: Loại này không hút ẩm và mát bằng thành phần 100% nhưng được cái có thêm thành phần nhựa PE nên không bị nhăn và xù như 100% cotton, nhìn chung loại này khá tốt để may áo thun cao cấp, thetshirtsfashion.com cũng hay dùng loại này để may áo thun quảng cáo và áo thun đồng phục
 c. Thun TC hay còn gọi là thun Cotton 35/65
 Nguồn gốc: được cấu tạo nên từ thành phần 35% sợi cotton và 65% sợ PE
 Đặc tính: Với nhiều thành phần sợi nhựa PE nên áo có cảm giác mềm mại của chất liệu Cotton và độ “đứng vải” của PE rất thích hợp cho may áo thun của Nam giới vì độ đứng vải tốt cho sản phẩm áo cố độ Nam tính và mạnh mẽ hơn
->>> quà tặng cho y tá ( ![http://thetshirtsfashion.com/nurses-t-shirts](gifts for nurse) )
+Xem thêm: quà tặng cho y tá ( ![http://thetshirtsfashion.com/nurses-t-shirts](gifts for nurse) )
 d. Thun trơn PE ( Polyeste, Thường gọi Pê- E )
 Nguồn gốc: Thành phần 100% từ sợi PE
 Đặc tính: Co giãn 2 chiều hoặc 4 chiều, Có độ bền cao và ít bị nhàu, xù, ít bị co khi sử dụng, ít bị bong, tróc, phai màu khi in họa tiết, nhưng không hút ẩm và thoáng mát bằng loại có nhiều thành phần cotton, nên được ít sử dụng hơn, có thể để may áo thun quảng cáo sử dụng một thời gian ngắn để quảng cáo một loại mặt hàng/ dịch vụ nào đó xong rồi không sử dụng nữa.
